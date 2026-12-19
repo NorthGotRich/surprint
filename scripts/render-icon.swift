@@ -26,7 +26,8 @@ NSGraphicsContext.current!.cgContext.clear(bounds)
 if badge {
     NSBezierPath(roundedRect: bounds.insetBy(dx: 12, dy: 12), xRadius: 224, yRadius: 224).addClip()
 }
-NSGradient(starting: color(0x192E37), ending: color(0x0A141B))!.draw(in: bounds, angle: -64)
+color(0x12161A).setFill()
+bounds.fill()
 
 func stroke(_ rgb: UInt32, width: CGFloat, make: (NSBezierPath) -> Void) {
     let path = NSBezierPath()
@@ -38,25 +39,21 @@ func stroke(_ rgb: UInt32, width: CGFloat, make: (NSBezierPath) -> Void) {
     path.stroke()
 }
 
-// A screen edge obscured where the ink crosses outside it.
-stroke(0xB1D5CD, width: 40) { path in
-    path.move(to: CGPoint(x: 260, y: 427))
-    path.line(to: CGPoint(x: 260, y: 680))
-    path.curve(to: CGPoint(x: 323, y: 743), controlPoint1: CGPoint(x: 260, y: 715), controlPoint2: CGPoint(x: 288, y: 743))
-    path.line(to: CGPoint(x: 570, y: 743))
-    path.move(to: CGPoint(x: 388, y: 282))
-    path.line(to: CGPoint(x: 704, y: 282))
-    path.curve(to: CGPoint(x: 767, y: 345), controlPoint1: CGPoint(x: 739, y: 282), controlPoint2: CGPoint(x: 767, y: 310))
-    path.line(to: CGPoint(x: 767, y: 493))
+// The glass of the screen, open where the mark crosses it.
+stroke(0xD7E4E8, width: 34) { path in
+    path.move(to: CGPoint(x: 196, y: 470))
+    path.line(to: CGPoint(x: 196, y: 730))
+    path.curve(to: CGPoint(x: 266, y: 800), controlPoint1: CGPoint(x: 196, y: 769), controlPoint2: CGPoint(x: 227, y: 800))
+    path.line(to: CGPoint(x: 390, y: 800))
+    path.move(to: CGPoint(x: 634, y: 224))
+    path.line(to: CGPoint(x: 758, y: 224))
+    path.curve(to: CGPoint(x: 828, y: 294), controlPoint1: CGPoint(x: 797, y: 224), controlPoint2: CGPoint(x: 828, y: 255))
+    path.line(to: CGPoint(x: 828, y: 470))
 }
 
-stroke(0x80F4C1, width: 70) { path in
-    path.move(to: CGPoint(x: 225, y: 283))
-    path.curve(to: CGPoint(x: 466, y: 473), controlPoint1: CGPoint(x: 328, y: 313), controlPoint2: CGPoint(x: 334, y: 449))
-    path.curve(to: CGPoint(x: 752, y: 700), controlPoint1: CGPoint(x: 604, y: 496), controlPoint2: CGPoint(x: 617, y: 528))
-    path.move(to: CGPoint(x: 613, y: 679))
-    path.line(to: CGPoint(x: 752, y: 700))
-    path.line(to: CGPoint(x: 739, y: 559))
+// A circle a pen didn't quite close. The gap sits low, so the mark still reads as a ring.
+stroke(0xFF4B3A, width: 68) { path in
+    path.appendArc(withCenter: CGPoint(x: 512, y: 530), radius: 188, startAngle: 318, endAngle: 286, clockwise: false)
 }
 
 NSGraphicsContext.restoreGraphicsState()

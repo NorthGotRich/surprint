@@ -41,7 +41,7 @@ cp "$ROOT_DIR/Resources/AppIcon.icns" "$ROOT_DIR/Resources/ScreenDraw.icns"
 
 swift build -c release --product ScreenDraw
 BIN_DIR="$(swift build -c release --show-bin-path)"
-APP_DIR="$ROOT_DIR/Marginlight.app"
+APP_DIR="$ROOT_DIR/Surprint.app"
 
 rm -rf "$APP_DIR"
 mkdir -p "$APP_DIR/Contents/MacOS" "$APP_DIR/Contents/Resources"

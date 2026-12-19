@@ -6,7 +6,7 @@ import UniformTypeIdentifiers
 import ScreenDrawCore
 #endif
 
-private let appName = "Marginlight"
+private let appName = "Surprint"
 
 private let paletteColors: [(name: String, color: NSColor)] = [
     ("Red", .systemRed),

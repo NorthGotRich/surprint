@@ -37,7 +37,7 @@
 		AA0000000000000000000032 /* MenuBarPencil.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = MenuBarPencil.png; sourceTree = "<group>"; };
 		AA0000000000000000000033 /* ToolbarPencil.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ToolbarPencil.png; sourceTree = "<group>"; };
 		AA0000000000000000000034 /* Wordmark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Wordmark.png; sourceTree = "<group>"; };
-		AA0000000000000000000040 /* Marginlight.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Marginlight.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000040 /* Surprint.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Surprint.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,7 +98,7 @@
 		AA0000000000000000000007 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AA0000000000000000000040 /* Marginlight.app */,
+				AA0000000000000000000040 /* Surprint.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -129,7 +129,7 @@
 			);
 			name = ScreenDraw;
 			productName = ScreenDraw;
-			productReference = AA0000000000000000000040 /* Marginlight.app */;
+			productReference = AA0000000000000000000040 /* Surprint.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -236,7 +236,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Resources/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Marginlight;
+				INFOPLIST_KEY_CFBundleDisplayName = Surprint;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -245,7 +245,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.northhaven.screendraw;
 				EXECUTABLE_NAME = ScreenDraw;
-				PRODUCT_NAME = Marginlight;
+				PRODUCT_NAME = Surprint;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 			};
@@ -262,7 +262,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Resources/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Marginlight;
+				INFOPLIST_KEY_CFBundleDisplayName = Surprint;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -271,7 +271,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.northhaven.screendraw;
 				EXECUTABLE_NAME = ScreenDraw;
-				PRODUCT_NAME = Marginlight;
+				PRODUCT_NAME = Surprint;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_VERSION = 5.0;
 			};

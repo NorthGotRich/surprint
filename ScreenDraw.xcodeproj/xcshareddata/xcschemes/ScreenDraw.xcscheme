@@ -15,7 +15,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "AA0000000000000000000002"
-               BuildableName = "Marginlight.app"
+               BuildableName = "Surprint.app"
                BlueprintName = "ScreenDraw"
                ReferencedContainer = "container:ScreenDraw.xcodeproj">
             </BuildableReference>
@@ -43,7 +43,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "AA0000000000000000000002"
-            BuildableName = "Marginlight.app"
+            BuildableName = "Surprint.app"
             BlueprintName = "ScreenDraw"
             ReferencedContainer = "container:ScreenDraw.xcodeproj">
          </BuildableReference>
@@ -60,7 +60,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "AA0000000000000000000002"
-            BuildableName = "Marginlight.app"
+            BuildableName = "Surprint.app"
             BlueprintName = "ScreenDraw"
             ReferencedContainer = "container:ScreenDraw.xcodeproj">
          </BuildableReference>
